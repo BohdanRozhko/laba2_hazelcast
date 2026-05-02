@@ -1,0 +1,11 @@
+hazelcast:
+  cluster-name: lab-cluster
+
+  network:
+    join:
+      multicast:
+        enabled: true
+
+  cp-subsystem:
+    cp-member-count: 3
+    group-size: 3
